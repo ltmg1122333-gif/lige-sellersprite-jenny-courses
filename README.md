@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 卖家精灵 Jenny老师课程清单
 
+## Cross-Border Lige · SellerSprite — Jenny's Course List
+
 54 节课程清单，可搜索筛选。
 
 打开 `index.html` 即可使用，无需安装。
